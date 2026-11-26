@@ -522,6 +522,15 @@ body.theme-swanling .card .card-icon { color: var(--heading); }
 .card.wide { grid-column: 1 / -1; }
 body.theme-swanling .card.wide { background: var(--lavender); }
 body.theme-swanling .card.wide p { max-width: 70ch; }
+/* Dark mode: the lavender cards get a brighter fill and the app's thin lavender
+   outline (as the app does in dark mode), so they stand out from the others. */
+@media (prefers-color-scheme: dark) {
+  body.theme-swanling .card.wide,
+  body.theme-swanling .tier.pro {
+    background: #383250;
+    box-shadow: inset 0 0 0 1.5px rgba(185, 174, 230, .55), 0 18px 44px rgba(0, 0, 0, .35);
+  }
+}
 
 body.theme-swanling .tier { border: none; box-shadow: var(--shadow); }
 body.theme-swanling .tier.free { background: var(--surface); }
