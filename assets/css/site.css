@@ -407,7 +407,7 @@ body.theme-space .btn-primary { box-shadow: 0 8px 30px rgba(102,235,199,.30); }
   font-size: .88rem; color: var(--muted);
 }
 body.theme-space .site-footer { background: rgba(0,0,0,.22); }
-.site-footer .wrap { display: grid; gap: 30px 22px; grid-template-columns: 1.6fr 1fr 1fr; }
+.site-footer .wrap { display: grid; gap: 30px 22px; grid-template-columns: 1.6fr 1fr 1fr 1fr; }
 @media (max-width: 700px) { .site-footer .wrap { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 420px) { .site-footer .wrap { grid-template-columns: 1fr; } }
 .site-footer .legal { line-height: 1.75; }
@@ -446,3 +446,96 @@ body.theme-space .site-footer { background: rgba(0,0,0,.22); }
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+
+/* ------------------------------------------------ Swanling theme -------- */
+
+/* Nunito ExtraBold for the Swanling title only – served from this site, see
+   assets/fonts/README.md. */
+@font-face {
+  font-family: "Nunito";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts/nunito-800-latin.woff2") format("woff2");
+}
+/* Swanling's pages wear the app's own palette (Swanling/DesignSystem/Theme.swift):
+   warm cream, white cards, soft pastels, and the app's rounded type everywhere.
+   On Apple devices ui-rounded is SF Pro Rounded – exactly the app's font. */
+
+body.theme-swanling {
+  --bg:          #FBF7F1;
+  --bg-alt:      #F5EFE6;
+  --bg-page:     #FBF7F1;
+  --surface:     #FFFFFF;
+  --surface-alt: #F5EFE6;
+  --ink:         #2B2A33;
+  --muted:       #6B6876;
+  --accent:      #2B2A33;
+  --accent-ink:  #FFFFFF;
+  --heading:     #7867B8;
+  --border:      #F0EAE0;
+  --border-soft: #F0EAE0;
+  --shadow:      0 1px 2px rgba(43, 42, 51, .03), 0 10px 30px rgba(43, 42, 51, .05);
+  --shadow-lg:   0 2px 4px rgba(43, 42, 51, .04), 0 22px 54px rgba(43, 42, 51, .09);
+  --radius:      24px;
+
+  --lavender: #E6E0F5;
+
+  --font-round: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-body:  var(--font-round);
+}
+
+@media (prefers-color-scheme: dark) {
+  body.theme-swanling {
+    --bg:          #1C1A24;
+    --bg-alt:      #221F2B;
+    --bg-page:     #1C1A24;
+    --surface:     #26232F;
+    --surface-alt: #221F2B;
+    --ink:         #F3EDE4;
+    --muted:       #C9C1D6;
+    --accent:      #F3EDE4;
+    --accent-ink:  #1C1A24;
+    --heading:     #B9AEE6;
+    --border:      #34303F;
+    --border-soft: #2D2A37;
+    --shadow:      none;
+    --shadow-lg:   0 22px 54px rgba(0, 0, 0, .35);
+
+    --lavender: #2E2B3E;
+  }
+}
+
+body.theme-swanling ::selection { background: #E6E0F5; color: #2B2A33; }
+body.theme-swanling .site-header { background: color-mix(in srgb, var(--bg) 86%, transparent); }
+body.theme-swanling .site-footer { background: var(--bg-alt); }
+body.theme-swanling .btn { border-radius: 16px; }
+
+body.theme-swanling .app-hero h1 { font-family: "Nunito", var(--font-round); font-weight: 800; letter-spacing: -0.01em; }
+body.theme-swanling .app-hero .mascot { width: 220px; margin-bottom: 14px; }
+body.theme-swanling .app-hero .tagline { color: var(--heading); }
+body.theme-swanling .app-hero .btn-quiet { background: var(--surface); }
+
+/* Few colours: white cards on cream, and the app's lavender as the one accent. */
+body.theme-swanling .card { border: none; }
+body.theme-swanling .card .card-icon { color: var(--heading); }
+.card.wide { grid-column: 1 / -1; }
+body.theme-swanling .card.wide { background: var(--lavender); }
+body.theme-swanling .card.wide p { max-width: 70ch; }
+
+body.theme-swanling .tier { border: none; box-shadow: var(--shadow); }
+body.theme-swanling .tier.free { background: var(--surface); }
+body.theme-swanling .tier.pro  { background: var(--lavender); }
+body.theme-swanling .tier p, body.theme-swanling .tier li { color: var(--ink); opacity: .8; }
+
+body.theme-swanling .doc-body h2 { color: var(--heading); }
+/* No underlines: links are told apart by the app's lavender and a bolder weight. */
+body.theme-swanling a,
+body.theme-swanling .applinks a:hover,
+body.theme-swanling .site-footer a:hover { text-decoration: none; }
+body.theme-swanling .doc-body a, body.theme-swanling .article-body a, body.theme-swanling .lede a,
+body.theme-swanling .doc .updated a { color: var(--heading); font-weight: 600; }
+body.theme-swanling .doc-body a:hover, body.theme-swanling .article-body a:hover,
+body.theme-swanling .lede a:hover, body.theme-swanling .doc .updated a:hover { opacity: .75; }
+body.theme-swanling .doc-body p, body.theme-swanling .doc-body li { color: var(--ink); opacity: .82; }
+body.theme-swanling .shots img { border: none; box-shadow: var(--shadow-lg); }

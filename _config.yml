@@ -38,6 +38,11 @@ defaults:
     values:
       layout: app-doc
       theme: space
+  # Swanling wears its own light theme. (Add "noindex: true" to keep an app's
+  # pages out of search engines, or "hidden: true" to take it off every list.)
+  - scope: { path: "_apps/swanling", type: "apps" }
+    values:
+      theme: swanling
 
 plugins:
   - jekyll-seo-tag

@@ -8,7 +8,12 @@ layout: base
 
 <section class="app-hero">
   <div class="wrap">
-    {%- if page.app_mascot %}
+    {%- if page.app_mascot and page.app_mascot_dark %}
+    <picture>
+      <source srcset="{{ page.app_mascot_dark | relative_url }}" media="(prefers-color-scheme: dark)">
+      <img class="mascot" src="{{ page.app_mascot | relative_url }}" alt="{{ page.app_mascot_alt }}">
+    </picture>
+    {%- elsif page.app_mascot %}
     <img class="mascot" src="{{ page.app_mascot | relative_url }}" alt="{{ page.app_mascot_alt }}">
     {%- elsif page.app_icon %}
     <img class="icon" src="{{ page.app_icon | relative_url }}" alt="">
@@ -55,7 +60,7 @@ layout: base
   <div class="wrap">
     <div class="grid grid-3">
       {%- for f in page.features %}
-      <div class="card">
+      <div class="card{% if f.wide %} wide{% endif %}">
         <div class="card-icon" aria-hidden="true">{{ f.icon }}</div>
         <h3>{{ f.title }}</h3>
         <p>{{ f.text }}</p>

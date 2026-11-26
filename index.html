@@ -20,6 +20,7 @@ description: >-
     <div class="btn-row">
       <a class="btn btn-primary" href="{{ '/apps/' | relative_url }}">See our apps</a>
       <a class="btn btn-ghost" href="{{ '/apps/muuka/' | relative_url }}">Meet MUUKA</a>
+      <a class="btn btn-ghost" href="{{ '/apps/swanling/' | relative_url }}">Meet Swanling</a>
     </div>
   </div>
 </section>
@@ -66,7 +67,7 @@ description: >-
   </div>
 </section>
 
-{%- assign featured = site.apps | where: "kind", "app" | sort: "nav_order" | first %}
+{%- assign featured = site.apps | where: "kind", "app" | where_exp: "a", "a.hidden != true" | sort: "nav_order" | first %}
 {%- if featured %}
 <section class="band tint">
   <div class="wrap">

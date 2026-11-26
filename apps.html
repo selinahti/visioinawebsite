@@ -20,7 +20,7 @@ description: >-
 
 <section class="band" style="padding-top:0">
   <div class="wrap">
-    {%- assign apps = site.apps | where: "kind", "app" | sort: "nav_order" %}
+    {%- assign apps = site.apps | where: "kind", "app" | where_exp: "a", "a.hidden != true" | sort: "nav_order" %}
     <div class="grid grid-2">
       {%- for app in apps %}
         {%- include app-card.html app=app %}

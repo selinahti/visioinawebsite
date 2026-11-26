@@ -1,6 +1,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="{% if page.theme == 'space' %}#050719{% else %}#114E5E{% endif %}">
+<meta name="theme-color" content="{% if page.theme == 'space' %}#050719{% elsif page.theme == 'swanling' %}#FBF7F1{% else %}#114E5E{% endif %}">
+{%- comment -%}
+  An app that isn't out yet: search engines are asked to stay away from its
+  pages until launch. See _config.yml.
+{%- endcomment -%}
+{%- if page.noindex or page.hidden %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
 <link rel="icon" href="{{ '/assets/img/visioina-mark.svg' | relative_url }}" type="image/svg+xml">
 {%- if page.app_icon %}
 <link rel="apple-touch-icon" href="{{ page.app_icon | relative_url }}">
