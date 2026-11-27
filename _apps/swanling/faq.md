@@ -103,7 +103,7 @@ optional reminder tells the one on duty.
 
 ### How does the weekly balance count?
 
-Every night shift counts 8 points. Every feed, diaper, sleep, solids, pumping
+Every night shift counts 5 points. Every feed, diaper, sleep, solids, pumping
 and medicine log counts 1, and every task done on Our list counts 2. It's a
 conversation starter, not a score.
 
