@@ -43,6 +43,8 @@ screenshots:
     alt: "The week summary: sleep, feeds and diapers day by day"
   - src: /assets/apps/swanling/shot-06.jpg
     alt: "Live Activities on the Lock Screen: the Sleepy Window, a feed, a nap and pumping"
+  - src: /assets/apps/swanling/shot-07.jpg
+    alt: "Private by design: no account, no ads, no tracking, your logs in your own iCloud"
   - src: /assets/apps/swanling/shot-04.jpg
     alt: "The Night view at 2.49: a big clock, whose night it is, and calm buttons in the dark"
 
@@ -112,8 +114,9 @@ tiers:
       - "Weekly balance — invisible work included"
       - "Live Activities on the Lock Screen and Dynamic Island"
       - "Logging from Apple Watch"
+      - "Caregivers — grandparents and helpers log too, up to five"
       - "Three or more children"
-    price: "1.99€ / month · 19.99€ / year with 7 days free · 29.99€ lifetime"
+    price: "2.99€ / month · 22.99€ / year with 7 days free · 35.99€ lifetime"
 ---
 
 ## Why Swanling

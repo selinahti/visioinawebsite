@@ -42,6 +42,16 @@ holding the phone.
 The shared logs are removed from their iPhone, and you keep everything. You can
 invite them again any time.
 
+### Can grandparents or a nanny log too?
+
+Yes, with Swanling Plus. **Settings → Caregivers → Add caregiver**, up to five, each in their own
+colour. They log feeds, sleep and diapers like you do, but they don't change
+the two swans or count in the balance. **Settings → Caregivers take night
+shifts** puts them in the night rotation too. To log from their
+own iPhone, invite them under Sharing and they pick their name when they join —
+or pick them under *Logged by* on your phone. If Plus ends, the caregivers you
+added and their logs stay.
+
 ## Swanling Plus
 
 ### Is Swanling free?
@@ -49,7 +59,8 @@ invite them again any time.
 Yes. Logging, sharing with your partner, the timeline, the week summary, Our
 list and two children are free, with no ads. Swanling Plus adds the Sleepy
 Window, the night-shift planner, the weekly balance, Live Activities, logging
-from Apple Watch and room for three or more children.
+from Apple Watch, caregivers such as grandparents, and room for three or more
+children.
 
 ### Does my partner need to pay for Plus?
 
@@ -58,7 +69,7 @@ both. Sharing logs with your partner is always free either way.
 
 ### What does Plus cost?
 
-1.99€ a month, 19.99€ a year with the first 7 days free, or 29.99€ once for
+2.99€ a month, 22.99€ a year with the first 7 days free, or 35.99€ once for
 lifetime. Prices can differ by country; the app always shows yours.
 
 ### I bought Plus on another phone. How do I get it back?
@@ -77,8 +88,9 @@ more children, new logs for the third and beyond need Plus again.
 
 A gentle guide to when your baby may be ready for the next nap or bedtime.
 It starts from what's typical for your child's age and is shaped by your own
-child's sleep as you log it. It's not medical advice and not a rule — watch
-your baby's sleepy cues too.
+child's sleep as you log it. It's an estimate, not a rule and not medical
+advice — watch your baby's sleepy cues too, and follow your clinic's advice if
+it differs.
 
 ### Why doesn't the Sleepy Window show yet?
 
@@ -86,6 +98,9 @@ It starts at 2 months. After that it needs a few days of logged sleep to get
 to know your child — Home shows how many days so far. It also hides when the
 last wake-up is too long ago to guess from. Keep logging naps and
 night sleep, including when your baby wakes up.
+
+Tried Plus before your baby was 2 months old? When the Sleepy Window opens,
+Swanling offers you a free week of Plus on us — no payment, nothing renews.
 
 ### How do I log a night waking?
 
