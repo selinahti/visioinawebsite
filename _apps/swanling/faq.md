@@ -44,13 +44,13 @@ invite them again any time.
 
 ### Can grandparents or a nanny log too?
 
-Yes, with Swanling Plus. **Settings → Caregivers → Add caregiver**, up to five, each in their own
-colour. They log feeds, sleep and diapers like you do, but they don't change
-the two swans or count in the balance. **Settings → Caregivers take night
-shifts** puts them in the night rotation too. To log from their
-own iPhone, invite them under Sharing and they pick their name when they join —
-or pick them under *Logged by* on your phone. If Plus ends, the caregivers you
-added and their logs stay.
+Yes, with Swanling Plus — up to five. **Settings → Caregivers → Invite
+caregiver**: they open the link on their own iPhone and add their name and
+colour. No iPhone of their own? *Add caregiver to this iPhone*, and pick them
+under *Logged by*. Caregivers log feeds, sleep and diapers and see the night shifts; the
+balance, Our list and the settings stay the parents'. **Settings → Caregivers
+take night shifts** puts them in the rotation. If Plus ends, caregivers and
+their logs stay.
 
 ## Swanling Plus
 
