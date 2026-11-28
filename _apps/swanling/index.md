@@ -28,6 +28,24 @@ platform: "iPhone and Apple Watch"
 # appstore_url:
 status: "Coming soon"
 
+# Display order, not file order. Each shot-NN.jpg keeps the number of the
+# screen it was captured from in the app repo (AppStore/screenshots/raw/), so
+# this list alone decides what the page shows first. Regenerate them with
+# AppStore/screenshots/website-shots.sh there.
+screenshots:
+  - src: /assets/apps/swanling/shot-01.jpg
+    alt: "Home: the Sleepy Window for the next nap, with one-tap Sleep, Feed and Diaper"
+  - src: /assets/apps/swanling/shot-05.jpg
+    alt: "A breastfeed running, with left and right side timers"
+  - src: /assets/apps/swanling/shot-03.jpg
+    alt: "Together: this week's night shifts, the week's balance and the shared list"
+  - src: /assets/apps/swanling/shot-02.jpg
+    alt: "The week summary: sleep, feeds and diapers day by day"
+  - src: /assets/apps/swanling/shot-06.jpg
+    alt: "Live Activities on the Lock Screen: the Sleepy Window, a feed, a nap and pumping"
+  - src: /assets/apps/swanling/shot-04.jpg
+    alt: "The Night view at 2.49: a big clock, whose night it is, and calm buttons in the dark"
+
 features:
   - icon: "🌙"
     title: Sleepy Window
