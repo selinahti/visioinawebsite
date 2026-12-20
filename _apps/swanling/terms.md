@@ -7,7 +7,7 @@ short_title: "Terms"
 app_name: Swanling
 app_url: /apps/swanling/
 brand_sub: Swanling
-updated: "Last updated: 26 November 2026"
+updated: "Last updated: 20 December 2026"
 description: "The terms that apply when you use Swanling, including Swanling Plus subscriptions and the lifetime purchase."
 ---
 
@@ -62,7 +62,8 @@ restore data for you, because we never have a copy.
 
 ## Using the app
 
-- You need to be an adult to agree to these terms.
+- If you're under 18, a parent or guardian needs to agree to these terms for
+  you.
 - Don't use Swanling for anything unlawful or to harm others.
 - We may update the app, change or remove features, or stop offering it. If we
   ever stop, we'll give reasonable notice and your data stays yours.
