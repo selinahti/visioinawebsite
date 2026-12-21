@@ -78,7 +78,7 @@ Sharing does.
 
 ### What does Plus cost?
 
-2.99€ a month, 22.99€ a year with the first 7 days free, or 35.99€ once for
+1.99€ a month, 17.99€ a year with the first 7 days free, or 28.99€ once for
 lifetime. Prices can differ by country; the app always shows yours.
 
 ### I bought Plus on another phone. How do I get it back?

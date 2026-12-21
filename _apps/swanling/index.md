@@ -41,6 +41,8 @@ screenshots:
     alt: "Together: this week's night shifts, the week's balance and the shared list"
   - src: /assets/apps/swanling/shot-02.jpg
     alt: "The week summary: sleep, feeds and diapers day by day"
+  - src: /assets/apps/swanling/shot-08.jpg
+    alt: "Sleep milestones: full nights so far, the longest stretch and the best run of nights"
   - src: /assets/apps/swanling/shot-06.jpg
     alt: "Live Activities on the Lock Screen: the Sleepy Window, a feed, a nap and pumping"
   - src: /assets/apps/swanling/shot-07.jpg
@@ -116,7 +118,7 @@ tiers:
       - "Logging from Apple Watch"
       - "Caregivers — grandparents and helpers log too, up to five"
       - "Three or more children"
-    price: "2.99€ / month · 22.99€ / year with 7 days free · 35.99€ lifetime"
+    price: "1.99€ / month · 17.99€ / year with 7 days free · 28.99€ lifetime"
 ---
 
 ## Why Swanling
