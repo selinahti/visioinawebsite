@@ -66,6 +66,16 @@ children.
 No, if you're in the same Apple Family Sharing group — one purchase covers you
 both. Sharing logs with your partner is always free either way.
 
+To get Plus on your partner's iPhone:
+
+1. Be in the same family in **iPhone Settings → your name → Family**.
+2. Check that **Purchase Sharing** is on there, for both of you.
+3. If Plus doesn't show yet, your partner opens the Plus page in Swanling and
+   taps **Restore**.
+
+Being in the same Swanling family doesn't share Plus by itself — Apple's Family
+Sharing does.
+
 ### What does Plus cost?
 
 2.99€ a month, 22.99€ a year with the first 7 days free, or 35.99€ once for
