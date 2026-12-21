@@ -52,6 +52,18 @@ Plus is billed by Apple: **iPhone Settings → your name → Subscriptions →
 Swanling**. Cancelling stops the next renewal; you keep Plus until the end of
 the paid period.
 
+### How do I move to a new iPhone?
+
+Sign in to the new iPhone with the same Apple ID and open Swanling: your family
+comes back from iCloud. For Plus, tap **Restore** on the Plus page.
+
+### The timer isn't on my Lock Screen or Apple Watch
+
+Live Activities and logging from Apple Watch are part of Plus. Check that
+**Settings → Live Activities & Dynamic Island** is on, and that Live
+Activities are allowed for Swanling in iPhone Settings. The Dynamic Island
+needs an iPhone 14 Pro or newer.
+
 ### How do I delete everything?
 
 **Settings → Delete all data.** See the

@@ -76,6 +76,12 @@ lifetime. Prices can differ by country; the app always shows yours.
 Open the Plus page and tap **Restore**, signed in with the Apple ID
 you bought with.
 
+### How do I cancel Plus?
+
+Plus is billed by Apple: **iPhone Settings → your name → Subscriptions →
+Swanling**. Cancelling stops the next renewal, and you keep Plus until the end
+of the paid period. Deleting the app doesn't cancel a subscription.
+
 ### What happens if Plus ends?
 
 Nothing you've logged is lost. Plus features stop, and if you have three or
@@ -85,9 +91,8 @@ more children, new logs for the third and beyond need Plus again.
 
 ### What is the Sleepy Window?
 
-A gentle guide to when your baby may be ready for the next nap or bedtime.
-It starts from what's typical for your child's age and is shaped by your own
-child's sleep as you log it. It's an estimate, not a rule and not medical
+A gentle guide to when your baby may be ready for the next nap or bedtime,
+shaped by your own child's sleep as you log it. It's an estimate, not a rule and not medical
 advice — watch your baby's sleepy cues too, and follow your clinic's advice if
 it differs.
 
@@ -114,6 +119,11 @@ awake is left out of the sleep total.
 In **Together**, plan whose night it is — alternate nights, or plan nights
 per child. After six in the evening Home shows whose night it is, and an
 optional reminder tells the one on duty.
+
+### We don't take turns at night. Can I turn night shifts off?
+
+Yes. **Settings → Night shifts → Off.** Swanling then hides night shifts and
+leaves them out of the weekly balance. Turn them back on any time.
 
 ### How does the weekly balance count?
 
@@ -161,18 +171,40 @@ in the Dynamic Island, with buttons to switch sides, pause or stop. When the
 baby is awake it shows when the Sleepy Window opens. Turn it off in Settings
 if you prefer.
 
+### Why don't I see the timer in the Dynamic Island?
+
+Live Activities are part of Plus, and they need to be on in **Settings → Live
+Activities & Dynamic Island**. The Dynamic Island itself needs an iPhone 14 Pro
+or newer; on other iPhones the timer shows on the Lock Screen.
+
 ## Your data
 
 ### Where is our data?
 
 On your devices and in the iCloud of the parent who set up the family, shared
-with the partner through Apple's iCloud sharing. Visioina has no servers for
+with your partner and any caregivers through Apple's iCloud sharing. Visioina has no servers for
 Swanling and cannot see your data.
+
+### Do I need iCloud?
+
+Only to share and to keep a copy. Without iCloud, Swanling works fully on one
+iPhone and keeps everything on it. To share with your partner or caregivers,
+everyone needs to be signed in to iCloud.
+
+If you sign out of iCloud or switch to another Apple ID, Swanling removes the
+family from that iPhone. Nothing is deleted from iCloud: sign back in with the
+same Apple ID and it comes back.
 
 ### What happens when I get a new iPhone?
 
 Sign in with the same Apple ID and open Swanling — your family comes back from
 iCloud.
+
+### What if I delete the app?
+
+With iCloud on, your family stays in iCloud and comes back when you install
+Swanling again. Without iCloud, everything was on that one iPhone, so deleting
+the app erases it for good. There's no copy anywhere else, not even with us.
 
 ### How do I delete everything?
 
@@ -182,7 +214,29 @@ partner keeps their data.
 
 ### Does Swanling show ads or sell data?
 
-Never. Swanling is paid for by Swanling Plus only.
+Never. Swanling is paid for by Swanling Plus only. See the
+[privacy policy]({{ '/apps/swanling/privacy/' | relative_url }}).
+
+### Is Swanling a medical app?
+
+No. Swanling is a log and routine planner for parents. It doesn't diagnose,
+prevent, monitor or treat any disease or condition, and it doesn't give medical
+advice. Medicine and temperature entries are your own notes: the app doesn't
+interpret them, give warnings or suggest doses. The Sleepy Window is an
+everyday suggestion for naps and bedtime. If you're worried about your baby,
+contact your child health clinic or doctor.
+
+### Is Swanling made with AI?
+
+There is no AI in the app, and nothing you log is sent to an AI service. The
+Sleepy Window does learn from your baby's own sleep, but inside the app on your
+own devices. Your logs aren't sent anywhere to work it out, and they never
+shape the Sleepy Window for other families.
+
+Swanling is made by people, with help. Parts of its code and texts began as
+drafts from AI tools, and every one was read, questioned and rewritten before
+it shipped. The swans and the other artwork are our own, drawn with our own
+code rather than an image generator or a stock library.
 
 ---
 
