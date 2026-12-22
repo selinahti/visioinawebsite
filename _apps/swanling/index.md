@@ -48,7 +48,7 @@ screenshots:
   - src: /assets/apps/swanling/shot-07.jpg
     alt: "Private by design: no account, no ads, no tracking, your logs in your own iCloud"
   - src: /assets/apps/swanling/shot-04.jpg
-    alt: "The Night view at 2.49: a big clock, whose night it is, and calm buttons in the dark"
+    alt: "The Night view at 3.00, half in its normal dark colours and half in dim red mode: a big clock, whose night it is, and calm buttons"
 
 features:
   - icon: "🌙"
