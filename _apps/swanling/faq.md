@@ -37,10 +37,29 @@ Yes — both parents can edit everything, and you can change who logged an
 entry too. That's on purpose: the one holding the baby often isn't the one
 holding the phone.
 
-### What happens if my partner leaves the family?
+### Who can do what?
 
-The shared logs are removed from their iPhone, and you keep everything. You can
-invite them again any time.
+- **The parent who set up the family** can do everything: log, edit and delete,
+  invite and remove people, and delete the whole family.
+- **The other parent** logs, edits and deletes everything too, including a
+  child's profile and logs. They can't invite or remove people who have joined.
+- **Caregivers** log and can correct entries, but delete only what they logged
+  themselves.
+
+These limits are there to keep everyday use simple. Everyone you invite can
+open the family's logs, so only invite people you trust.
+
+### What happens if someone leaves or is removed?
+
+The family's logs disappear from their iPhone, and everything they logged stays
+with the family. You can invite them again any time from **Settings → Sharing →
+Manage sharing**: when they join, they tap **I've been in this family before**
+and pick their old name.
+
+### What if the parent who set up the family stops?
+
+The family lives in that parent's iCloud. If they delete all data or stop
+sharing, it disappears from everyone else's iPhone too, so talk about it first.
 
 ### Can grandparents or a nanny log too?
 
@@ -207,20 +226,25 @@ same Apple ID and it comes back.
 
 ### What happens when I get a new iPhone?
 
-Sign in with the same Apple ID and open Swanling — your family comes back from
-iCloud.
+If you set up the family, sign in with the same Apple ID and open Swanling: it
+comes back from iCloud. Then pick your own name.
+
+If you joined someone else's family, open their invite link again on the new
+iPhone, tap **I've been in this family before** and pick your name.
 
 ### What if I delete the app?
 
 With iCloud on, your family stays in iCloud and comes back when you install
-Swanling again. Without iCloud, everything was on that one iPhone, so deleting
+Swanling again (if you joined someone else's family, open their invite link
+again). Without iCloud, everything was on that one iPhone, so deleting
 the app erases it for good. There's no copy anywhere else, not even with us.
 
 ### How do I delete everything?
 
 **Settings → Delete all data.** If you set up the family, this also deletes the
-iCloud copy and stops sharing. If you joined a family, you leave it and your
-partner keeps their data.
+iCloud copy and removes the family from everyone you share it with. If you
+joined a family, you leave it and the others keep everything. You need an
+internet connection, so the iCloud copy really goes.
 
 ### Does Swanling show ads or sell data?
 
