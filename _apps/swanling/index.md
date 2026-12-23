@@ -8,15 +8,15 @@ nav_order: 1
 title: "Swanling — Baby Tracker for Two"
 app_name: Swanling
 brand_sub: Swanling
-tagline: "Calm baby tracking for both parents."
+tagline: "Know when the next nap is coming."
 summary: >-
-  One-tap feeds, sleep and diapers on both your iPhones, a gentle Sleepy Window
-  for the next sleep, and a fair way to share the load — night shifts, a shared
-  list and a weekly balance.
+  A calm, simple baby tracker for both parents. The Sleepy Window gently guides
+  you to the next nap and bedtime. Sleep, feeds and diapers are one tap away,
+  and you can share the nights fairly.
 description: >-
-  Swanling is a baby tracker for iPhone and Apple Watch, made for two parents.
-  Log feeds, sleep and diapers in one tap, share everything with your partner
-  through iCloud, and take turns at night. No ads, no account, no tracking.
+  Swanling is a calm, simple baby tracker for iPhone and Apple Watch, made for
+  two parents. See when the next nap is coming, log sleep, feeds and diapers in
+  one tap, and share it all with your partner. No ads, no account, no tracking.
 
 app_icon: /assets/apps/swanling/icon.png
 app_mascot: /assets/apps/swanling/swans.png
@@ -54,13 +54,26 @@ features:
   - icon: "🌙"
     title: Sleepy Window
     text: >-
-      A gentle guide to when the next nap or bedtime may be coming, shaped by
-      your own child's sleep. A guide, never a rule.
+      From two months, a gentle guide to the next nap and bedtime, shaped by
+      your baby's own sleep, so you can start winding down before the
+      overtired tears. A guide, never a rule.
   - icon: "🍼"
     title: One-tap logging
     text: >-
-      Feeds with left and right timers, bottles, pumping, sleep, diapers,
-      solids, medicine and growth. Forgot one? Add it afterwards in seconds.
+      Sleep, feeds and diapers in one tap. Swanling remembers the
+      side you fed on, and pumping, solids, medicine and growth are close by.
+      Forgot one? Add it afterwards in seconds.
+  - icon: "🕯️"
+    title: Night view
+    text: >-
+      Extra dim, with a big clock and calm buttons, so you can log with one eye
+      open. One tap turns it deep red, gentler on tired eyes in a dark
+      room.
+  - icon: "🌿"
+    title: Calm and simple
+    text: >-
+      Soft colours, big buttons and nothing you don't need. Made for one hand
+      and a tired mind: open it, tap once, and go back to your baby.
   - icon: "🦢"
     title: Made for two
     text: >-
@@ -78,10 +91,15 @@ features:
       A shared to-do list for the invisible work — vaccinations, the next size
       of clothes, buying more nappies — with your own categories.
   - icon: "⌚️"
-    title: Lock Screen and Watch
+    title: Apple Watch
     text: >-
-      With Plus: running timers on the Lock Screen and in the Dynamic Island,
-      and quick logging on Apple Watch when your hands are full.
+      With Plus: the Sleepy Window on your wrist, and quick logging when your
+      hands are full.
+  - icon: "📱"
+    title: Lock Screen
+    text: >-
+      With Plus: running timers and the Sleepy Window on the Lock Screen and in
+      the Dynamic Island, without opening the app.
   - icon: "🔒"
     title: Private by design
     wide: true
@@ -99,7 +117,8 @@ tiers:
     text: >-
       Everything you need to log a day, together.
     points:
-      - "Feeds, sleep, diapers, pumping, solids, medicine and growth"
+      - "Sleep, feeds, diapers, pumping, solids, medicine and growth"
+      - "The Night view, with a red mode"
       - "Sharing everything with your partner"
       - "The day timeline, chart and the week summary"
       - "Our list, with your own categories"
@@ -124,7 +143,8 @@ tiers:
 ## Why Swanling
 
 Most baby trackers are made for one tired person holding the phone. Swanling
-is made for two.
+is made for two, and kept calm, simple and beautiful to look at, with everyday
+logs just one tap away.
 
 Whoever does the feed logs it, and it's on the other phone before the bottle is
 rinsed. Nobody has to ask "when did she last eat?" at three in the morning, and
@@ -133,6 +153,8 @@ nobody has to keep the whole day in their head.
 The night-shift planner means one of you can actually sleep. Our list holds the
 things that otherwise live in one parent's head. And if you'd rather not see
 who did what, no-comparing mode turns every score off.
+
+Know when the next nap is coming — and sleep a little more yourself.
 
 ### Not medical advice
 
