@@ -111,6 +111,12 @@ Plus is billed by Apple: **iPhone Settings → your name → Subscriptions →
 Swanling**. Cancelling stops the next renewal, and you keep Plus until the end
 of the paid period. Deleting the app doesn't cancel a subscription.
 
+### Can I switch from a subscription to lifetime?
+
+Yes. Cancel the subscription first, as above. When it ends, choose **Lifetime**
+on the Plus page. Buying lifetime doesn't cancel a subscription by itself; only
+you can do that, in your iPhone's Settings.
+
 ### What happens if Plus ends?
 
 Nothing you've logged is lost. Plus features stop, and if you have three or
