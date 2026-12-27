@@ -113,9 +113,10 @@ of the paid period. Deleting the app doesn't cancel a subscription.
 
 ### Can I switch from a subscription to lifetime?
 
-Yes. Cancel the subscription first, as above. When it ends, choose **Lifetime**
-on the Plus page. Buying lifetime doesn't cancel a subscription by itself; only
-you can do that, in your iPhone's Settings.
+Yes. In Swanling, go to **Settings → Switch to Lifetime**. Then cancel your
+subscription: only you can do that, and Swanling opens the right page for you.
+Lifetime starts straight away, and time left on the subscription isn't refunded,
+so near the end of a paid period is a good moment.
 
 ### What happens if Plus ends?
 
