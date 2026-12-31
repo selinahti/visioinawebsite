@@ -23,10 +23,9 @@ app_mascot: /assets/apps/swanling/swans.png
 app_mascot_dark: /assets/apps/swanling/swans-dark.png
 app_mascot_alt: "Two white swans whose necks form a heart"
 platform: "iPhone and Apple Watch"
-# Paste the App Store link here on launch day: apps.apple.com/app/id<number>
-# (no country in the path, so each visitor lands in their own store).
-# appstore_url:
-status: "Coming soon"
+# No country in the path, so each visitor lands in their own store.
+appstore_url: https://apps.apple.com/app/id6849945118
+status: "Out now"
 
 # Display order, not file order. Each shot-NN.jpg keeps the number of the
 # screen it was captured from in the app repo (AppStore/screenshots/raw/), so
